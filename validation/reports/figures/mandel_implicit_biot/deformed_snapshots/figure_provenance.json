@@ -1,0 +1,71 @@
+{
+  "case_directory": "/home/jfoster/projects/research/reactive_transport/multicomponent_reactive_flow/validation/results/mandel_implicit_biot/field_snapshots/large_fine",
+  "deck_sha256": "5ea03a69cb2be080f61ba3d85869c1f77cf02464106b85c73183270d7ea57180",
+  "exaggeration_of_length": 0.1,
+  "figures": [
+    {
+      "color_limits": [
+        0.012576919238671292,
+        72.20315692456207
+      ],
+      "color_scale": "log",
+      "exaggeration": 2.4756451920269646,
+      "field": "pressure",
+      "field_location": "node",
+      "figure": "mandel_deformed_pressure_contours",
+      "reference": null,
+      "snapshot_times": [
+        0.04,
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.7
+      ],
+      "unit_scale": 1e-06
+    },
+    {
+      "color_limits": [
+        0.9701693297020402,
+        1.004537419909106
+      ],
+      "color_scale": "linear",
+      "exaggeration": 2.4756451920269646,
+      "field": "biot_coefficient",
+      "field_location": "element",
+      "figure": "mandel_deformed_biot_contours",
+      "reference": 0.6,
+      "snapshot_times": [
+        0.04,
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.7
+      ],
+      "unit_scale": 1.0
+    },
+    {
+      "color_limits": [
+        1.0068263888603475,
+        1.042620179423603
+      ],
+      "color_scale": "linear",
+      "exaggeration": 2.4756451920269646,
+      "field": "intrinsic_density_ratio",
+      "field_location": "element",
+      "figure": "mandel_deformed_density_contours",
+      "reference": null,
+      "snapshot_times": [
+        0.04,
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.7
+      ],
+      "unit_scale": 1.0
+    }
+  ],
+  "nodal_fields_sha256": "f5c48c85e055cf3a594ae2799d6a8d9cbd22a8c2fd0f594e7de5d9a12eacef27"
+}

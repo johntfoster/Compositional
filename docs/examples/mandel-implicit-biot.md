@@ -143,3 +143,53 @@ between the implicit coefficient and Equation (7) is
 
 The full numerical record and reproduction command are in
 `validation/reports/mandel_implicit_biot.md`.
+
+## Current-configuration fields
+
+The verification load expands the layer laterally by about
+\(1\times10^{-4}\ \mathrm{m}\), which is two orders of magnitude smaller than
+the layer thickness, so at that load the deformed and undeformed configurations
+coincide within the line width of a figure. The field figures therefore use the
+finite-deformation continuation of the companion finite-strain Biot paper. The
+quarter domain, \(0\le x\le1\ \mathrm{m}\) and \(0\le y\le0.1\ \mathrm{m}\),
+and the \(40\times4\) Q2/Q1 mesh with \(\Delta t=0.002\ \mathrm{s}\) are those
+of the verification case, and the top platen compresses the layer by
+\(0.01\ \mathrm{m}\) over \(0.2\ \mathrm{s}\) and then holds that displacement
+fixed. The prescribed compression is ten percent of the layer thickness and one
+hundred times the verification displacement, which makes the coupling between
+the pressure transient and the solid deformation visible.
+
+Every pane is drawn on the exaggerated current configuration, so the colours
+are carried by the displaced finite elements. A single factor, \(\times2.48\),
+scales both displacement components in every pane of every figure; it is chosen
+so that the largest lateral displacement spans ten percent of the layer length.
+The dashed outline marks the undeformed domain and the solid outline marks the
+displaced perimeter of each pane. The top row holds the snapshots at
+\(t=0.04\), \(0.1\), and \(0.2\ \mathrm{s}\) and the bottom row holds
+\(t=0.3\), \(0.5\), and \(0.7\ \mathrm{s}\). All six panes of a figure share
+one colour scale and one colour bar.
+
+![Water pressure on the exaggerated current configuration](../assets/mandel_implicit_biot/mandel_deformed_pressure_contours.svg)
+
+The water pressure spans \(0.013\) to \(72.2\ \mathrm{MPa}\), so it is drawn on
+one shared logarithmic scale for all six panes. The drained edge holds the
+pressure at exactly zero, which the logarithmic scale cannot represent, and
+those values take the lowest colour of the shared scale.
+
+![Biot coefficient on the exaggerated current configuration](../assets/mandel_implicit_biot/mandel_deformed_biot_contours.svg)
+
+![Intrinsic solid density on the exaggerated current configuration](../assets/mandel_implicit_biot/mandel_deformed_density_contours.svg)
+
+The three figures describe one mechanism. The compression reaches its full
+\(0.01\ \mathrm{m}\) at \(t=0.2\ \mathrm{s}\), where the water pressure peaks
+at \(72.2\ \mathrm{MPa}\) at the undrained center and the lateral expansion
+peaks at \(0.040\ \mathrm{m}\) at the drained edge. The drained edge holds
+\(p=0\), so the solid there carries the entire applied stress and compresses
+the most; its Biot coefficient falls to \(0.583\), while the undrained center
+stays at \(0.599\), close to the reference value \(B_0=0.6\). The mineral state
+follows the pore pressure: the mineral is densest at the undrained center,
+where \(\rho_s/\rho_{s0}=1.043\) against \(1.036\) at the drained edge. After
+the ramp ends the pressure decays to \(0.64\ \mathrm{MPa}\) at
+\(t=0.7\ \mathrm{s}\), the lateral expansion relaxes from \(0.040\) to
+\(0.027\ \mathrm{m}\), and both solid-state panes become nearly uniform, with
+\(B=0.582\) and \(\rho_s/\rho_{s0}=1.036\) over the whole layer.
