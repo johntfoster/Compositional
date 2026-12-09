@@ -13,6 +13,6 @@ concurrency:
   cancel-in-progress: true
 jobs:
   site:
-    uses: johntfoster/research-agent-workflows/.github/workflows/research-site.yml@bd82f7bed44ecb3ae7e2e6895a990ef456b8c23c
+    uses: johntfoster/research-agent-workflows/.github/workflows/research-site.yml@26bba699cacd51085390f2857791d1ecac2ee3c3
     with:
       deploy: ${{ github.ref == 'refs/heads/master' && github.event_name != 'pull_request' }}
