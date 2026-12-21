@@ -12,14 +12,8 @@
     "copilot": {
       "skills_dir": ".github/skills"
     },
-    "grok-build": {
-      "skills_dir": ".grok/skills"
-    },
     "opencode": {
       "skills_dir": ".opencode/skills"
-    },
-    "pi": {
-      "skills_dir": ".pi/skills"
     },
     "codex-legacy": {
       "skills_dir": ".codex/skills"
